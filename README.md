@@ -1,0 +1,1 @@
+Minha prova acabou ficando imcompleta, acabou dando problema no vscode, mais consegui arrumar, mas acabou nao executando totalmente o codigo e faltou algumas partes, mas estou a disposição para explicar oque foi feito, desculpa pelo transtorno.
